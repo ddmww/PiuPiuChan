@@ -11,7 +11,7 @@
 <br /><br />
 
 <a href="https://www.ppchan.top/"><img src="https://img.shields.io/badge/%E5%94%AF%E4%B8%80%E5%AE%98%E7%BD%91-www.ppchan.top-DB3069?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PiuPiu酱唯一官网 www.ppchan.top" /></a>
-<a href="https://www.ppchan.top/download"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88-v2.9.0-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="PiuPiu酱最新正式版 v2.9.0 安卓下载" /></a>
+<a href="https://www.ppchan.top/download"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88-v2.9.1-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="PiuPiu酱最新正式版 v2.9.1 安卓下载" /></a>
 <a href="https://www.ppchan.top/"><img src="https://img.shields.io/badge/%E8%A7%92%E8%89%B2%E5%8D%A1%E6%A0%87%E5%87%86-Tavern%20V2-7763CD?style=for-the-badge" alt="支持 Tavern V2 酒馆角色卡与世界书" /></a>
 <a href="#live2d-换装衣橱"><img src="https://img.shields.io/badge/Live2D%20%E6%8D%A2%E8%A3%85-8%20%E5%A5%97%E9%80%A0%E5%9E%8B%20%C2%B7%20%E4%B8%93%E5%B1%9E%E8%AF%AD%E9%9F%B3-262541?style=for-the-badge" alt="Live2D 8套换装与专属语音" /></a>
 
@@ -19,7 +19,7 @@
 
 **在 PiuPiu酱，用一句话创造你的 AI 伙伴。听见 TA 的声音，把心动的剧情画成插画。**
 
-[访问唯一官网](https://www.ppchan.top/) &nbsp;·&nbsp; [下载安卓正式版 (APK)](https://www.ppchan.top/download) &nbsp;·&nbsp; [探索功能亮点](#探索-piupiu酱) &nbsp;·&nbsp; [Live2D 换装衣橱](#live2d-换装衣橱) &nbsp;·&nbsp; [v2.9.0 更新日志](./CHANGELOG.md) &nbsp;·&nbsp; [常见问题](#常见问题)
+[访问唯一官网](https://www.ppchan.top/) &nbsp;·&nbsp; [下载安卓正式版 (APK)](https://www.ppchan.top/download) &nbsp;·&nbsp; [探索功能亮点](#探索-piupiu酱) &nbsp;·&nbsp; [Live2D 换装衣橱](#live2d-换装衣橱) &nbsp;·&nbsp; [v2.9.1 更新日志](./CHANGELOG.md) &nbsp;·&nbsp; [常见问题](#常见问题)
 
 </div>
 
@@ -52,8 +52,8 @@ PiuPiu酱是一款面向安卓平台的现代化 **AI 角色聊天与互动陪�
       <p>内置永久记忆机制，在聊天过程中主动召回相关往事；喜爱的对白可随时添加<strong>剧情书签</strong>直达楼层，世界书与状态栏条目均支持<strong>自由拖拽排序</strong>，整理设定得心应手。</p>
     </td>
     <td width="50%" valign="top">
-      <h3>语音朗读 · 听见角色的声音</h3>
-      <p>为每位角色自由挑选音色并微调语速与音量，支持单句点播与自动连播，与背景音乐和谐共存不冲突；Live2D 换装衣橱更内置与每套造型匹配的<strong>专属定制语音</strong>。</p>
+      <h3>语音朗读 &amp; 千面声演 · 听见角色的声音</h3>
+      <p>内置免费本色朗读与 <strong>「千面声演」AI 演技配音（现已开放 VIP / SVIP 专属可用）</strong>，30 种基底声线与配音提示词自由定制，与背景音乐和谐共存不冲突；Live2D 换装衣橱更内置 8 套<strong>专属定制语音</strong>。</p>
     </td>
   </tr>
   <tr>
@@ -86,15 +86,16 @@ PiuPiu酱是一款面向安卓平台的现代化 **AI 角色聊天与互动陪�
 
 ---
 
-## v2.9.0 更新亮点
+## v2.9.1 更新亮点
 
 > 完整历史更新说明请查阅 **[CHANGELOG.md](./CHANGELOG.md)** 或 **[GitHub Releases](https://github.com/ddmww/PiuPiuChan/releases)**。
 
 - **全新「AI 编辑」功能上线**：支持用 AI 编辑修改**任意角色卡**，点击角色卡编辑按钮即可选择使用，无论是润色台词、增补设定还是重构排版，都能高效完成。
 - **「灵感画室」＋ 市场一键分享**：在本地生图设置新增独立**「灵感画室」**，无需进入对话即可输入提示词自由生图（已安装离线翻译模型时自动英译）；同时支持将**角色卡、世界书、正则、预设**一键分享至聊天室。
+- **「千面声演」升级为全会员专属（VIP / SVIP 均可用）**：深受喜爱的 AI 演技配音「千面声演」不再仅限 SVIP，持有有效 VIP 或 SVIP 卡密切至专属通道即可畅享 5 套演技预设与 30 种基底声线。
 - **内置专属资源代理线路（直连 ＋ 防“鬼图”）**：角色卡中的外部图片、视频等资源自动走代理直连加载，无需梯子也能顺畅打开，同时有效避免恶意图片替换（如“鬼图”）。
 - **机器人知识库 ＋ 条目拖拽排序**：聊天室 PiuPiu酱 陪聊机器人内置完整软件知识库，随时提问秒答；世界书条目、状态栏条目等均支持直接拖拽调整顺序。
-- **兼容性与稳定性深度打磨**：增强对「约会App」等复杂互动角色卡的兼容性；彻底修复语音朗读与背景音乐相互冲突的问题；深度优化闪退体验。
+- **兼容性与稳定性深度打磨**：增强对「约会App」等复杂互动角色卡的兼容性；彻底修复语音朗读与背景音乐相互冲突的问题；深度优化重型预设与 WebView 内存闪退问题，并焕新模型选择弹窗独立图标与本地生图界面细节。
 
 ---
 
@@ -105,7 +106,7 @@ PiuPiu酱是一款面向安卓平台的现代化 **AI 角色聊天与互动陪�
 | **唯一官方网站** | [https://www.ppchan.top/](https://www.ppchan.top/) |
 | **最新正式版直达** | [https://www.ppchan.top/download](https://www.ppchan.top/download)（始终指向最新正式版 APK） |
 | **支持系统** | Android（安卓客户端 APK 安装包） |
-| **当前正式版本** | `v2.9.0` |
+| **当前正式版本** | `v2.9.1` |
 | **意见反馈与联系** | 应用内 `设置 → 关于与帮助 → 意见反馈` · 官方邮箱 `piupiu@piupiu.us.ci` |
 
 ---
@@ -133,13 +134,13 @@ PiuPiu酱的唯一官方网站为 <a href="https://www.ppchan.top/">https://www.
 <details>
 <summary><strong>如何用 AI 制卡或用 AI 修改已有角色卡？</strong></summary>
 <br />
-新建角色时可选择「AI 制卡」，填写一句灵感并回答几个设定问题即可生成完整角色卡；自 <code>v2.9.0</code> 起还新增了「AI 编辑」功能，点击任意已有角色卡的编辑按钮即可选择使用 AI 协助改卡，并对照原文逐项审阅确认。自动生成世界书需 VIP / SVIP，生成正则需对应永久卡。
+新建角色时可选择「AI 制卡」，填写一句灵感并回答几个设定问题即可生成完整角色卡；自 <code>v2.9.1</code> 起还新增了「AI 编辑」功能，点击任意已有角色卡的编辑按钮即可选择使用 AI 协助改卡，并对照原文逐项审阅确认。自动生成世界书需 VIP / SVIP，生成正则需对应永久卡。
 </details>
 
 <details>
 <summary><strong>本地剧情生图与灵感画室支持哪些安卓手机？</strong></summary>
 <br />
-支持 5 种本地生图量化模型以及天玑（Dimensity）等兼容安卓机型的 GPU 本地绘图；自 <code>v2.9.0</code> 起还可在本地生图设置里直接进入「灵感画室」自由输入提示词生图（下载离线翻译模型后会自动英译）。若当前设备不适合本地推理，也可随时切换云端生图。
+支持 5 种本地生图量化模型以及天玑（Dimensity）等兼容安卓机型的 GPU 本地绘图；自 <code>v2.9.1</code> 起还可在本地生图设置里直接进入「灵感画室」自由输入提示词生图（下载离线翻译模型后会自动英译）。若当前设备不适合本地推理，也可随时切换云端生图。
 </details>
 
 <details>
@@ -155,7 +156,7 @@ PiuPiu酱的唯一官方网站为 <a href="https://www.ppchan.top/">https://www.
 ### 下一句，换你开场。
 
 <a href="https://www.ppchan.top/download">
-  <img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E5%89%8D%E5%BE%80%E5%AE%98%E7%BD%91%E4%B8%8B%E8%BD%BD-PiuPiu%E9%85%B1%20v2.9.0-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="立即前往官网下载 PiuPiu酱 v2.9.0" />
+  <img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E5%89%8D%E5%BE%80%E5%AE%98%E7%BD%91%E4%B8%8B%E8%BD%BD-PiuPiu%E9%85%B1%20v2.9.1-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="立即前往官网下载 PiuPiu酱 v2.9.1" />
 </a>
 
 <br /><br />

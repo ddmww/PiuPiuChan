@@ -11,7 +11,7 @@
 <br /><br />
 
 <a href="https://www.ppchan.top/"><img src="https://img.shields.io/badge/%E5%94%AF%E4%B8%80%E5%AE%98%E7%BD%91-www.ppchan.top-DB3069?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PiuPiu酱唯一官网 www.ppchan.top" /></a>
-<a href="https://www.ppchan.top/download"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88-v2.9.6-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="PiuPiu酱最新正式版 v2.9.6 安卓下载" /></a>
+<a href="https://www.ppchan.top/download"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88-v2.9.7-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="PiuPiu酱最新正式版 v2.9.7 安卓下载" /></a>
 <a href="https://www.ppchan.top/"><img src="https://img.shields.io/badge/%E8%A7%92%E8%89%B2%E5%8D%A1%E6%A0%87%E5%87%86-Tavern%20V2-7763CD?style=for-the-badge" alt="支持 Tavern V2 酒馆角色卡与世界书" /></a>
 <a href="#live2d-换装衣橱"><img src="https://img.shields.io/badge/Live2D%20%E6%8D%A2%E8%A3%85-8%20%E5%A5%97%E9%80%A0%E5%9E%8B%20%C2%B7%20%E4%B8%93%E5%B1%9E%E8%AF%AD%E9%9F%B3-262541?style=for-the-badge" alt="Live2D 8套换装与专属语音" /></a>
 
@@ -19,7 +19,7 @@
 
 **在 PiuPiu酱，用一句话创造你的 AI 伙伴。听见 TA 的声音，把心动的剧情画成插画。**
 
-[访问唯一官网](https://www.ppchan.top/) &nbsp;·&nbsp; [下载安卓正式版 (APK)](https://www.ppchan.top/download) &nbsp;·&nbsp; [探索功能亮点](#探索-piupiu酱) &nbsp;·&nbsp; [Live2D 换装衣橱](#live2d-换装衣橱) &nbsp;·&nbsp; [v2.9.6 更新日志](./CHANGELOG.md) &nbsp;·&nbsp; [常见问题](#常见问题)
+[访问唯一官网](https://www.ppchan.top/) &nbsp;·&nbsp; [下载安卓正式版 (APK)](https://www.ppchan.top/download) &nbsp;·&nbsp; [探索功能亮点](#探索-piupiu酱) &nbsp;·&nbsp; [Live2D 换装衣橱](#live2d-换装衣橱) &nbsp;·&nbsp; [v2.9.7 更新日志](./CHANGELOG.md) &nbsp;·&nbsp; [常见问题](#常见问题)
 
 </div>
 
@@ -86,7 +86,7 @@ PiuPiu酱是一款面向安卓平台的现代化 **AI 角色聊天与互动陪�
 
 ---
 
-## v2.9.6 更新亮点
+## v2.9.7 更新亮点
 
 > 完整历史更新说明请查阅 **[CHANGELOG.md](./CHANGELOG.md)** 或 **[GitHub Releases](https://github.com/ddmww/PiuPiuChan/releases)**。
 
@@ -95,7 +95,7 @@ PiuPiu酱是一款面向安卓平台的现代化 **AI 角色聊天与互动陪�
 - **「用户人设」升级为按会话独立绑定**：设置页专心管理全局人设库，从「我的角色」开聊（选完开场白后）若已有人设自动弹出人设选择窗（支持直接不选），聊内右上角 `⋮ → 用户人设` 可随时为**当前会话**更换或取消人设，同一角色卡的不同存档彻底隔离互不干扰。
 - **全局资源市场共创更自由**：解除从市场下载的全局世界书、全局正则与全局预设的前端重传限制，便于二次微调分享（后端保留智能去重校验）。
 - **原生悬浮窗体系全面统一**：统一角色脚本、RUBY、自动总结与聊天室四大原生悬浮球为 `48×48` 现代磨砂玻璃质感、去除冗余角标与入场弹跳动画，并全部支持丝滑的左右靠边吸附。
-- **全面修虫与底层安全/稳态加固**：彻底修复生产构建下 RUBY 弹窗样式丢失、角色脚本悬浮球偶发不显示、图片全屏预览双指放大后按系统返回键导致全界面缩放残留、第三方 `<html>` 浮窗越权压盖弹窗以及全局预设条目偶发清空（`0/0`）等问题；强化多类复杂酒馆角色卡、历史楼层状态栏、嵌套括号高亮、远程脚本、离线翻译独立进程与本地生图 QNN 环境配置兼容性。
+- **全面修虫与复杂角色卡/预设深度性能优化**：根治第三方脚本模态窗引发的宿主弹窗锁死与页面失灵问题（自动收起脚本菜单、保护宿主弹窗/悬浮球不被 `inert` 锁死并退出自动复原）；以严格线性检测彻底消除大型压缩单行卡内脚本（如「墨墨露出」悬浮球）进聊长时间卡死，并补齐 jQuery 反向宿主挂载兼容；新增宿主/沙箱双端 `SillyTavern.getContext()` 版本号懒缓存与热路径短路，彻底化解高频轮询预设（如「小金预设」）导致的持续卡顿；同步保留对 RUBY 生产样式隔离、图片放大返回防缩放残留与全局预设防清空（`0/0`）的全部加固。
 
 ---
 
@@ -106,7 +106,7 @@ PiuPiu酱是一款面向安卓平台的现代化 **AI 角色聊天与互动陪�
 | **唯一官方网站** | [https://www.ppchan.top/](https://www.ppchan.top/) |
 | **最新正式版直达** | [https://www.ppchan.top/download](https://www.ppchan.top/download)（始终指向最新正式版 APK） |
 | **支持系统** | Android（安卓客户端 APK 安装包） |
-| **当前正式版本** | `v2.9.6` |
+| **当前正式版本** | `v2.9.7` |
 | **意见反馈与联系** | 应用内 `设置 → 关于与帮助 → 意见反馈` · 官方邮箱 `piupiu@piupiu.us.ci` |
 
 ---
@@ -156,7 +156,7 @@ PiuPiu酱的唯一官方网站为 <a href="https://www.ppchan.top/">https://www.
 ### 下一句，换你开场。
 
 <a href="https://www.ppchan.top/download">
-  <img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E5%89%8D%E5%BE%80%E5%AE%98%E7%BD%91%E4%B8%8B%E8%BD%BD-PiuPiu%E9%85%B1%20v2.9.6-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="立即前往官网下载 PiuPiu酱 v2.9.6" />
+  <img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E5%89%8D%E5%BE%80%E5%AE%98%E7%BD%91%E4%B8%8B%E8%BD%BD-PiuPiu%E9%85%B1%20v2.9.7-FB548D?style=for-the-badge&logo=android&logoColor=white" alt="立即前往官网下载 PiuPiu酱 v2.9.7" />
 </a>
 
 <br /><br />
